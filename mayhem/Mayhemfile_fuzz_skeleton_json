@@ -1,0 +1,9 @@
+project: savantenvs/spine-runtimes
+target: fuzz_skeleton_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_skeleton_json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_skeleton_json
+    libfuzzer: true
+    timeout: 5
