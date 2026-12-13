@@ -1,0 +1,9 @@
+project: savantenvs/spine-runtimes
+target: fuzz_spine_c
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_spine_c/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_spine_c
+    libfuzzer: true
+    timeout: 5
